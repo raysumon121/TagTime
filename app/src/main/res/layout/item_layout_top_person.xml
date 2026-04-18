@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_margin="4dp"
+    android:padding="4dp"
+    android:background="@drawable/backgroud_border"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/topPersonImageId"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <TextView
+        android:id="@+id/topPersonPositionId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/semi2White"
+        android:text="#1"
+        android:textSize="38sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/topPersonNameId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="Rabindra nath tagore"
+        android:textColor="@color/black"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/topPersonDesignationId"
+        app:layout_constraintStart_toEndOf="@+id/topPersonPositionId"
+        app:layout_constraintTop_toTopOf="@+id/topPersonPositionId" />
+
+    <TextView
+        android:id="@+id/topPersonDesignationId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A Writter and Dancer"
+        android:textColor="@color/black"
+        android:textSize="17sp"
+        app:layout_constraintBottom_toBottomOf="@+id/topPersonPositionId"
+        app:layout_constraintStart_toStartOf="@+id/topPersonNameId" />
+
+    <TextView
+        android:id="@+id/topPersonSummaryId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/semiWhite"
+        android:textColor="@color/black"
+        android:textSize="17sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/topPersonImageId" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

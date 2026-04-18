@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "515929887317",
+    "project_id": "tag-info-de28c",
+    "storage_bucket": "tag-info-de28c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515929887317:android:a69fc13d6900ded7787adc",
+        "android_client_info": {
+          "package_name": "com.raykay121.taginfo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn3oeQ-xjrwVd0at8GzJEeONOaVDUDUzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
