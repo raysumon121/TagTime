@@ -25,7 +25,7 @@ Tech Stack
 - Material Components
 - Retrofit
 - SharedPreferences
-- 
+
 
 What I Learned
 During this project I learned:
